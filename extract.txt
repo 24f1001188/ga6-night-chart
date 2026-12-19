@@ -1,0 +1,11 @@
+1. Open the assigned Daily Revenue chart.
+2. Record the assignment ID displayed on the page.
+3. Select the D01-D04 range using the date-range dropdown.
+4. Click each date button and record its exact revenue value.
+5. Select the D05-D08 range and repeat the process.
+6. Select the D09-D12 range and repeat the process.
+7. Store all 12 values as whole-number integers in report.json.
+8. Verify that every date from D01 through D12 is present.
+9. Commit report.json, README.md and extract.txt together.
+10. Push the commit and construct the report permalink using
+    the full 40-character commit SHA.
